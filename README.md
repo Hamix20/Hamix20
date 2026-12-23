@@ -1,150 +1,182 @@
-<div align="center">
-
-<!-- Header Image with Gradient -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7209B7,F72585,4CC9F0&height=300&section=header&text=Hamidreza%20Ranjkesh&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Elite%20Full%20Stack%20Engineer%20%7C%20AI%20Architect%20%7C%20Cybersecurity%20Expert&descAlignY=55&descAlign=50" width="100%"/>
-
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=4CC9F0&center=true&vCenter=true&width=800&lines=Mastering+AI+Integration+%26+Automation;Building+Scalable+Secure+Infrastructures;Advanced+Python+%26+Go+Development;Next-Gen+Telegram+Bot+Architecture" alt="Typing SVG" />
-</a>
-
-<!-- Social Links -->
 <p>
-  <a href="https://t.me/Hamix_20">
-    <img src="https://img.shields.io/badge/Telegram-@Hamix__20-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a1a"/>
-  </a>
-  <a href="mailto:hamidreza.ranjkesh80@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a"/>
-  </a>
-  <a href="https://github.com/Hamix20">
-    <img src="https://img.shields.io/badge/GitHub-Hamix20-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a"/>
-  </a>
+<a href="https://hamix20.ir/?lang=en">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner-light.webp" alt="Hamidreza Ranjkesh, full-stack developer: web, bots and 3D. A glass letter H in front of a ring of project covers." width="100%">
+  </picture>
+</a>
 </p>
 
-</div>
+I design a product, write its back end and interface, and put it on the server it runs on. Most of my work is websites with serious admin panels, Telegram bots and mini apps, Android apps and 3D pages.
 
----
+<p dir="rtl">سایت و پنل مدیریت، ربات و مینی‌اپ تلگرام، اپلیکیشن اندروید و صفحه‌های سه‌بعدی می‌سازم و خودم روی سرور راه می‌اندازم. نسخه فارسی همه پروژه‌ها در <a href="https://hamix20.ir/?lang=fa">hamix20.ir</a> است.</p>
 
-### 🚀 **Mission Statement**
+<p>
+  <a href="https://hamix20.ir/?lang=en"><img src="assets/links/site.svg" alt="Website: hamix20.ir" height="42"></a>&nbsp;
+  <a href="https://t.me/Hamix_20"><img src="assets/links/telegram.svg" alt="Telegram: @Hamix_20" height="42"></a>&nbsp;
+  <a href="mailto:hamidreza.ranjkesh80@gmail.com"><img src="assets/links/email.svg" alt="Send an email" height="42"></a>
+</p>
 
-> *"To engineer the future through intelligent automation and unbreakable security."*
+## Selected work
 
-🔭 **Focus:** Pioneering **Offline LLM Systems** & **High-Frequency Automation**.
-⚡ **Code:** Clean, Efficient, Scalable.
-🌱 **Learning:** Advanced Neural Networks & Zero-Trust Architecture.
+Each cover opens the full story: the problem, what I built, how it works and the decisions behind it. Most of the code is private.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/gbco-china?lang=en"><img src="assets/projects/gbco-china.webp" alt="Screens of GBCO China" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/gbco-china?lang=en">GBCO China</a></h3>
+<p>The website, admin panel and support desk of a China–Iran trading company, in three languages, with live chat and a 3D freight globe.</p>
+<p><sub>Laravel, Filament, Livewire, Three.js, Reverb</sub></p>
+<p><a href="https://gbcochina.com">Live site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/ladepeh?lang=en"><img src="assets/projects/ladepeh.webp" alt="Screens of Ladepeh" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/ladepeh?lang=en">Ladepeh</a></h3>
+<p>An online shop for international fashion brands: a Persian and English storefront, one clear price in toman, and a studio that runs the business.</p>
+<p><sub>Next.js, React, Laravel, PostgreSQL, Meilisearch</sub></p>
+<p><a href="https://ladepeh.com">Live site</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/veradex-expert?lang=en"><img src="assets/projects/veradex-expert.webp" alt="Screens of Veradex Expert" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/veradex-expert?lang=en">Veradex Expert</a></h3>
+<p>A cinematic 3D landing page and customer dashboard for a MetaTrader 5 trading expert. Scrolling plays the film.</p>
+<p><sub>Three.js, Blender, WebGL, Node.js</sub></p>
+<p><a href="https://github.com/Hamix20/veradex_site">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/pasarguard-telegram-mini-app?lang=en"><img src="assets/projects/pasarguard-telegram-mini-app.webp" alt="Screens of PasarGuard Mini App" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/pasarguard-telegram-mini-app?lang=en">PasarGuard Mini App</a></h3>
+<p>Runs a whole PasarGuard panel, its nodes and its server from inside Telegram, with a live terminal in your pocket.</p>
+<p><sub>Python, FastAPI, Telegram Mini Apps</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/yadava?lang=en"><img src="assets/projects/yadava.webp" alt="Screens of Yadava" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/yadava?lang=en">Yadava</a></h3>
+<p>A Persian to-do app for Android that reminds you in your own voice. Fully offline, with no account.</p>
+<p><sub>Flutter, Dart, Kotlin, SQLite</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamix20.ir/projects/telegram-server-control?lang=en"><img src="assets/projects/telegram-server-control.webp" alt="Screens of Telegram Server Control" width="100%"></a>
+<h3><a href="https://hamix20.ir/projects/telegram-server-control?lang=en">Telegram Server Control</a></h3>
+<p>A Linux server run with buttons from a chat, and an AI coding agent that asks before it acts.</p>
+<p><sub>Python, Telegram Bot API, systemd, Docker</sub></p>
+</td>
+</tr>
+</table>
 
-### 🧠 **Artificial Intelligence Arsenal**
+## More projects
 
-The cutting-edge models powering my development workflow:
+| Project | What it does |
+| :-- | :-- |
+| **[Hesabdari](https://hamix20.ir/projects/hesabdari-sms-accounting?lang=en)** | An Android app that turns Iranian bank messages into a personal ledger, and cannot reach the internet. |
+| **[Ladepeh Poster](https://hamix20.ir/projects/ladepeh-poster?lang=en)** | Finds new products in fashion stores, prices them in toman and publishes them once approved in Telegram. |
+| **[Gold and Currency Rates Bot](https://hamix20.ir/projects/gold-currency-rates-bot?lang=en)** | Keeps a Telegram channel up to date with gold, currency and crypto prices, in one message that edits itself. |
+| **[Legend Team](https://hamix20.ir/projects/legend-team?lang=en)** | Share text and files without an account and let them expire on their own. |
+| **[MT5 Trade Monitor](https://hamix20.ir/projects/mt5-trade-monitor?lang=en)** | A desktop app that watches MetaTrader 5 accounts and reports every trade to Telegram, chart included. |
+| **[hamix20.ir](https://hamix20.ir/projects/hamix-portfolio-site?lang=en)** | My own site: a glass logo that bends the projects behind it, and a panel that edits every page. |
+| **[Telegram Channel Forwarder](https://hamix20.ir/projects/telegram-forwarder?lang=en)** | Moves a channel’s archive to another channel you run, then keeps the two in step. [Source code](https://github.com/Hamix20/telegram-forwarder) |
 
-<div align="center">
-
-| **Model** | **Role** |
-| :---: | :--- |
-| ![Claude](https://img.shields.io/badge/Claude_3.5-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white) | **Primary Coding Assistant & Logic Architect** |
-| ![ChatGPT](https://img.shields.io/badge/ChatGPT_4o-OpenAI-74AA9C?style=for-the-badge&logo=openai&logoColor=white) | **Creative Ideation & General Purpose Reasoning** |
-| ![Gemini](https://img.shields.io/badge/Gemini_1.5-Google_DeepMind-8E75B2?style=for-the-badge&logo=google&logoColor=white) | **Multimodal Analysis & Data Processing** |
-| ![Gamma](https://img.shields.io/badge/Gamma-Presentation_AI-5D3FD3?style=for-the-badge&logo=gamma&logoColor=white) | **Automated Content Generation & Visualization** |
-| ![Perplexity](https://img.shields.io/badge/Perplexity-Search_Engine-22B5BF?style=for-the-badge&logo=perplexity&logoColor=white) | **Real-time Research & Fact Verification** |
-
-</div>
-
----
-
-### 🛠️ **Technical Command Center**
-
-<div align="center">
-
-#### **Core Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a1a)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=1a1a1a)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=1a1a1a)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=1a1a1a)
-
-#### **Frontend & Interface**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=1a1a1a)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=1a1a1a)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1a1a)
-
-#### **Infrastructure & DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=1a1a1a)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a1a)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white&labelColor=1a1a1a)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a1a)
-
-#### **Security & Network**
-![V2Ray](https://img.shields.io/badge/V2Ray-Project-2F89FC?style=for-the-badge&logo=v2ray&logoColor=white&labelColor=1a1a1a)
-![Ollama](https://img.shields.io/badge/Ollama-Local_AI-000000?style=for-the-badge&logo=ollama&logoColor=white&labelColor=DC143C)
-
-</div>
-
----
-
-### 💎 **Elite Project Portfolio**
-
-<details open>
-<summary><b>🤖 AI & Automation Engines</b></summary>
+<details>
+<summary><b>Smaller tools and experiments</b></summary>
 <br>
 
-| Project | Description | Tech Stack |
-|:--------|:------------|:-----------|
-| **🌌 Local AI Nexus** | A secure, offline LLM inference platform utilizing **Qwen2.5** via **Ollama**. Ensures 100% data privacy and zero-latency processing. | `Python` `Flask` `Ollama` |
-| **⚡ Good Sender Ultimate** | Enterprise-grade Telegram automation suite with advanced **RAT** capabilities. Features multi-threaded message distribution and stealth operation. | `Python` `Asyncio` `Telegram API` |
-| **📈 Sina CFX Trader** | High-frequency cryptocurrency trading bot. Executes trades based on real-time signal analysis and market volatility. | `Python` `Trading APIs` |
-| **🔐 GenCode VPN Bot** | Automated subscription management system for Legend Team VPN services. Handles user keys and billing logic. | `Python` `Telegram Bot` |
-| **📨 Mass DM Blaster** | Scalable direct messaging tool for Telegram. Implements intelligent rate-limiting and account rotation to bypass anti-spam measures. | `Python` `Telethon` |
-| **👤 Bio Sync Manager** | Automated profile management tool that synchronizes bios across multiple Telegram accounts instantly. | `Python` `Telegram API` |
+| Tool | What it does |
+| :-- | :-- |
+| **Local AI Nexus** | A private chat with Qwen2.5 on your own machine, through Ollama and Flask. |
+| **Sina CFX Trader** | A Python bot that places crypto trades from signals. |
+| **GenCode VPN Bot** | A Telegram bot that manages subscriptions and user keys. |
+| **Bio Sync Manager** | Keeps the bio of several Telegram accounts the same. |
+| **File Splitter Pro** | Splits large files and joins them again, written in Go. |
+| **Alpha System Clear** | Clears caches and temporary files, written in Go. |
+| **Digital ID Gen** | Draws student ID cards in the browser with drag and drop. |
 
 </details>
 
-<details open>
-<summary><b>🛡️ Cybersecurity & Network Warfare</b></summary>
-<br>
+## Tools I work with
 
-| Project | Description | Tech Stack |
-|:--------|:------------|:-----------|
-| **🚀 SSH Brute Force X** | High-performance, concurrent SSH auditing tool. Features dictionary attacks with smart retry logic and connection pooling. | `Go` `Concurrency` |
-| **🔍 Password Nevis** | Advanced pattern recognition tool for password security auditing. Analyzes complexity and vulnerability. | `Python` |
-| **💰 Wallet Hunter** | Blockchain scanning utility designed to discover and validate active cryptocurrency wallet addresses. | `Go` `Blockchain APIs` |
+**Back end**
 
-</details>
+<p>
+  <img src="assets/tools/laravel.svg" alt="Laravel" height="30">
+  <img src="assets/tools/php.svg" alt="PHP" height="30">
+  <img src="assets/tools/filament.svg" alt="Filament" height="30">
+  <img src="assets/tools/livewire.svg" alt="Livewire" height="30">
+  <img src="assets/tools/python.svg" alt="Python" height="30">
+  <img src="assets/tools/fastapi.svg" alt="FastAPI" height="30">
+  <img src="assets/tools/node-js.svg" alt="Node.js" height="30">
+  <img src="assets/tools/go.svg" alt="Go" height="30">
+  <img src="assets/tools/cpp.svg" alt="C++" height="30">
+</p>
 
-<details open>
-<summary><b>⚙️ System Utilities & Core Tools</b></summary>
-<br>
+**Front end and 3D**
 
-| Project | Description | Tech Stack |
-|:--------|:------------|:-----------|
-| **✂️ File Splitter Pro** | Ultra-fast file manipulation utility. Splits and merges large datasets using optimized I/O streams. | `Go` `IO Streams` |
-| **🧹 Alpha System Clear** | Automated system optimization tool. Cleans registry, cache, and temporary files to maximize performance. | `Go` `System APIs` |
-| **🆔 Digital ID Gen** | Interactive student ID card generator. Features drag-and-drop interface with real-time Canvas rendering. | `JS (ES6)` `HTML5` `Canvas API` |
+<p>
+  <img src="assets/tools/next-js.svg" alt="Next.js" height="30">
+  <img src="assets/tools/react.svg" alt="React" height="30">
+  <img src="assets/tools/typescript.svg" alt="TypeScript" height="30">
+  <img src="assets/tools/javascript.svg" alt="JavaScript" height="30">
+  <img src="assets/tools/three-js.svg" alt="Three.js" height="30">
+  <img src="assets/tools/webgl.svg" alt="WebGL" height="30">
+  <img src="assets/tools/blender.svg" alt="Blender" height="30">
+  <img src="assets/tools/tailwind-css.svg" alt="Tailwind CSS" height="30">
+  <img src="assets/tools/alpine-js.svg" alt="Alpine.js" height="30">
+  <img src="assets/tools/vite.svg" alt="Vite" height="30">
+</p>
 
-</details>
+**Mobile**
 
----
+<p>
+  <img src="assets/tools/flutter.svg" alt="Flutter" height="30">
+  <img src="assets/tools/dart.svg" alt="Dart" height="30">
+  <img src="assets/tools/kotlin.svg" alt="Kotlin" height="30">
+  <img src="assets/tools/react-native.svg" alt="React Native" height="30">
+  <img src="assets/tools/expo.svg" alt="Expo" height="30">
+</p>
 
-### 📊 **GitHub Analytics**
+**Bots and AI**
 
-<div align="center">
+<p>
+  <img src="assets/tools/telegram-bot-api.svg" alt="Telegram Bot API" height="30">
+  <img src="assets/tools/telegram-mini-apps.svg" alt="Telegram Mini Apps" height="30">
+  <img src="assets/tools/claude-api.svg" alt="Claude API" height="30">
+  <img src="assets/tools/ollama.svg" alt="Ollama" height="30">
+  <img src="assets/tools/playwright.svg" alt="Playwright" height="30">
+  <img src="assets/tools/metatrader-5.svg" alt="MetaTrader 5" height="30">
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hamix20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7209B7&icon_color=4CC9F0&text_color=ffffff&count_private=true" height="180" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamix20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7209B7&text_color=ffffff" height="180" />
+**Data and search**
 
-</div>
+<p>
+  <img src="assets/tools/mariadb.svg" alt="MariaDB" height="30">
+  <img src="assets/tools/mysql.svg" alt="MySQL" height="30">
+  <img src="assets/tools/postgresql.svg" alt="PostgreSQL" height="30">
+  <img src="assets/tools/sqlite.svg" alt="SQLite" height="30">
+  <img src="assets/tools/redis.svg" alt="Redis" height="30">
+  <img src="assets/tools/meilisearch.svg" alt="Meilisearch" height="30">
+</p>
 
-<div align="center">
-<br>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hamix20&theme=tokyonight&hide_border=true&background=0D1117&ring=F72585&fire=F72585&currStreakLabel=4CC9F0" />
-</div>
+**Servers**
 
-<div align="center">
-<br>
-<img src="https://github-profile-trophy.vercel.app/?username=Hamix20&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15" width="100%"/>
-</div>
+<p>
+  <img src="assets/tools/linux.svg" alt="Linux" height="30">
+  <img src="assets/tools/docker.svg" alt="Docker" height="30">
+  <img src="assets/tools/nginx.svg" alt="nginx" height="30">
+  <img src="assets/tools/systemd.svg" alt="systemd" height="30">
+  <img src="assets/tools/cloudflare.svg" alt="Cloudflare" height="30">
+  <img src="assets/tools/bash.svg" alt="Bash" height="30">
+  <img src="assets/tools/git.svg" alt="Git" height="30">
+  <img src="assets/tools/v2ray.svg" alt="V2Ray" height="30">
+</p>
 
-<div align="center">
-<br>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7209B7,F72585,4CC9F0&height=100&section=footer" width="100%"/>
-</div>
+I also work with Claude, ChatGPT, Gemini, Perplexity and Gamma.
+
+## Work with me
+
+A few lines about what you need are enough to start, in Persian or English. Write to me on [Telegram](https://t.me/Hamix_20) or through the form on [hamix20.ir](https://hamix20.ir/contact?lang=en).

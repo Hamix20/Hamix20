@@ -4,7 +4,7 @@
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" alt="Hamidreza Ranjkesh, full-stack developer: web, bots and 3D. A glass letter H in front of a ring of project covers." width="100%">
+    <img src="assets/banner-light.webp" alt="Hamidreza Ranjkesh, full-stack developer: web, bots and 3D. Above the name, project covers turn on a 3D ring." width="100%">
   </picture>
 </a>
 </p>
@@ -80,7 +80,7 @@ Each cover opens the full story: the problem, what I built, how it works and the
 | **[Gold and Currency Rates Bot](https://hamix20.ir/projects/gold-currency-rates-bot?lang=en)** | Keeps a Telegram channel up to date with gold, currency and crypto prices, in one message that edits itself. |
 | **[Legend Team](https://hamix20.ir/projects/legend-team?lang=en)** | Share text and files without an account and let them expire on their own. |
 | **[MT5 Trade Monitor](https://hamix20.ir/projects/mt5-trade-monitor?lang=en)** | A desktop app that watches MetaTrader 5 accounts and reports every trade to Telegram, chart included. |
-| **[hamix20.ir](https://hamix20.ir/projects/hamix-portfolio-site?lang=en)** | My own site: a glass logo that bends the projects behind it, and a panel that edits every page. |
+| **[hamix20.ir](https://hamix20.ir/projects/hamix-portfolio-site?lang=en)** | My own site: real projects on a 3D ring you can spin, and a panel that edits every page. |
 | **[Telegram Channel Forwarder](https://hamix20.ir/projects/telegram-forwarder?lang=en)** | Moves a channel’s archive to another channel you run, then keeps the two in step. [Source code](https://github.com/Hamix20/telegram-forwarder) |
 
 <details>
